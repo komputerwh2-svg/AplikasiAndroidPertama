@@ -1,4 +1,4 @@
-﻿package com.example.aplikasipertama;
+package com.example.aplikasipertama;
 
 import android.os.Bundle;
 import androidx.appcompat.app.AppCompatActivity;
